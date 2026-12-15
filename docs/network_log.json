@@ -1,0 +1,66 @@
+[
+ {
+  "m": "GET",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 200,
+  "ct": "application/json; charset=utf-8",
+  "pd": "",
+  "body": "{\"success\":true,\"data\":[{\"id\":\"3\",\"judul\":\"Fetch API dan AJAX\",\"isi\":\"Fetch memungkinkan JavaScript mengambil data dari server tanpa reload halaman.\"},{\"id\":\"2\",\"judul\":\"Mengenal JSON\",\"isi\":\"JSON adalah format pertukaran data berbentuk teks yang ringan dan mudah dibaca.\"},{\"id\":\"1\",\"judul\":\"Belajar REST API\",\"isi\":\"REST API adalah gaya perancangan API berbasis resource dan HTTP method.\"}]}"
+ },
+ {
+  "m": "GET",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 200,
+  "ct": "application/json; charset=utf-8",
+  "pd": "",
+  "body": "{\"success\":true,\"data\":[{\"id\":\"3\",\"judul\":\"Fetch API dan AJAX\",\"isi\":\"Fetch memungkinkan JavaScript mengambil data dari server tanpa reload halaman.\"},{\"id\":\"2\",\"judul\":\"Mengenal JSON\",\"isi\":\"JSON adalah format pertukaran data berbentuk teks yang ringan dan mudah dibaca.\"},{\"id\":\"1\",\"judul\":\"Belajar REST API\",\"isi\":\"REST API adalah gaya perancangan API berbasis resource dan HTTP method.\"}]}"
+ },
+ {
+  "m": "GET",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 200,
+  "ct": "application/json; charset=utf-8",
+  "pd": "",
+  "body": "{\"success\":true,\"data\":[{\"id\":\"3\",\"judul\":\"Fetch API dan AJAX\",\"isi\":\"Fetch memungkinkan JavaScript mengambil data dari server tanpa reload halaman.\"},{\"id\":\"2\",\"judul\":\"Mengenal JSON\",\"isi\":\"JSON adalah format pertukaran data berbentuk teks yang ringan dan mudah dibaca.\"},{\"id\":\"1\",\"judul\":\"Belajar REST API\",\"isi\":\"REST API adalah gaya perancangan API berbasis resource dan HTTP method.\"}]}"
+ },
+ {
+  "m": "POST",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 400,
+  "ct": "application/json; charset=utf-8",
+  "pd": "{\"judul\":\"\",\"isi\":\"\"}",
+  "body": "{\"success\":false,\"message\":\"Judul dan isi wajib diisi\"}"
+ },
+ {
+  "m": "POST",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 201,
+  "ct": "application/json; charset=utf-8",
+  "pd": "{\"judul\":\"Praktikum 12 oleh Sairin\",\"isi\":\"Artikel ini dikirim dengan Fetch (POST) tanpa reload halaman. NIM 312510134.\"}",
+  "body": "{\"success\":true,\"message\":\"Artikel berhasil ditambahkan\",\"id\":4}"
+ },
+ {
+  "m": "GET",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 200,
+  "ct": "application/json; charset=utf-8",
+  "pd": "",
+  "body": "{\"success\":true,\"data\":[{\"id\":\"4\",\"judul\":\"Praktikum 12 oleh Sairin\",\"isi\":\"Artikel ini dikirim dengan Fetch (POST) tanpa reload halaman. NIM 312510134.\"},{\"id\":\"3\",\"judul\":\"Fetch API dan AJAX\",\"isi\":\"Fetch memungkinkan JavaScript mengambil data dari server tanpa reload halaman.\"},{\"id\":\"2\",\"judul\":\"Mengenal JSON\",\"isi\":\"JSON adalah format pertukaran data berbentuk teks yang ringan dan mudah dibaca.\"},{\"id\":\"1\",\"judul\":\"Belajar REST API\",\"isi\":\"REST API adalah gaya perancangan API berbasis resource dan HTTP method.\"}]}"
+ },
+ {
+  "m": "POST",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 201,
+  "ct": "application/json; charset=utf-8",
+  "pd": "{\"judul\":\"<script>alert(\\\"XSS\\\")</script>\",\"isi\":\"<b>tebal</b> <img src=x onerror=alert(1)>\"}",
+  "body": "{\"success\":true,\"message\":\"Artikel berhasil ditambahkan\",\"id\":5}"
+ },
+ {
+  "m": "GET",
+  "u": "/Lab10Web/api/artikel.php",
+  "s": 200,
+  "ct": "application/json; charset=utf-8",
+  "pd": "",
+  "body": "{\"success\":true,\"data\":[{\"id\":\"5\",\"judul\":\"<script>alert(\\\"XSS\\\")<\\/script>\",\"isi\":\"<b>tebal<\\/b> <img src=x onerror=alert(1)>\"},{\"id\":\"4\",\"judul\":\"Praktikum 12 oleh Sairin\",\"isi\":\"Artikel ini dikirim dengan Fetch (POST) tanpa reload halaman. NIM 312510134.\"},{\"id\":\"3\",\"judul\":\"Fetch API dan AJAX\",\"isi\":\"Fetch memungkinkan JavaScript mengambil data dari server tanpa reload halaman.\"},{\"id\":\"2\",\"judul\":\"Mengenal JSON\",\"isi\":\"JSON adalah format pertukaran data berbentuk teks yang ringan dan mudah dibaca.\"},{\"id\":\"1\",\"judul\":\"Belajar REST API\",\"isi\":\"REST API adalah gaya perancangan API berbasis resource dan HTTP method.\"}]}"
+ }
+]

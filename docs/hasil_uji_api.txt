@@ -1,0 +1,57 @@
+
+### 1. GET daftar artikel
+HTTP 200
+{"success":true,"data":[{"id":"3","judul":"Fetch API dan AJAX","isi":"Fetch memungkinkan JavaScript mengambil data dari server tanpa reload halaman."},{"id":"2","judul":"Mengenal JSON","isi":"JSON adalah format pertukaran data berbentuk teks yang ringan dan mudah dibaca."},{"id":"1","judul":"Belajar REST API","isi":"REST API adalah gaya perancangan API berbasis resource dan HTTP method."}]}
+
+### 4. POST tanpa login -> 401
+HTTP 401
+{"success":false,"message":"Silakan login terlebih dahulu"}
+
+### 6. Method tidak didukung (OPTIONS) -> 405
+HTTP 405
+{"success":false,"message":"Method tidak diizinkan"}
+login HTTP 302 -> http://127.0.0.1:8080/Lab10Web/index.php?page=dashboard/index
+
+### POST login tanpa token CSRF -> 403
+HTTP 403
+{"success":false,"message":"Token CSRF tidak valid"}
+
+### 3. POST judul/isi kosong -> 400
+HTTP 400
+{"success":false,"message":"Judul dan isi wajib diisi"}
+
+### 5. POST valid setelah login -> 201
+HTTP 201
+{"success":true,"message":"Artikel berhasil ditambahkan","id":4}
+
+### 9. POST berisi HTML (disimpan apa adanya, ditampilkan sebagai teks)
+HTTP 201
+{"success":true,"message":"Artikel berhasil ditambahkan","id":5}
+
+### GET satu artikel id=4
+HTTP 200
+{"success":true,"data":{"id":4,"judul":"Artikel Sairin","isi":"Dikirim lewat API oleh Sairin bin Rubad (312510134)."}}
+
+### PUT id=4 -> 200
+HTTP 200
+{"success":true,"message":"Artikel berhasil diperbarui"}
+
+### PATCH id=4 judul saja -> 200
+HTTP 200
+{"success":true,"message":"Artikel berhasil diperbarui"}
+
+### PUT id tidak valid -> 400
+HTTP 400
+{"success":false,"message":"ID tidak valid"}
+
+### DELETE id=999 -> 404
+HTTP 404
+{"success":false,"message":"Artikel tidak ditemukan"}
+
+### DELETE id=5 -> 200
+HTTP 200
+{"success":true,"message":"Artikel berhasil dihapus"}
+
+### DELETE tanpa login -> 401
+HTTP 401
+{"success":false,"message":"Silakan login terlebih dahulu"}
